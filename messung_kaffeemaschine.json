@@ -1,0 +1,32 @@
+{
+    "0": {
+        "Temperatur": 99,
+        "Füllstand": 0,
+        "Pumpe gestartet": false,
+        "Maßnahme für die gemessene Temperatur": "Netzteil anschließen"
+    },
+    "1": {
+        "Temperatur": 7,
+        "Füllstand": 0,
+        "Pumpe gestartet": false,
+        "Maßnahme für die gemessene Temperatur": "Netzteil anschließen"
+    },
+    "2": {
+        "Temperatur": 87,
+        "Füllstand": 0,
+        "Pumpe gestartet": false,
+        "Maßnahme für die gemessene Temperatur": "Ursache für Timeout überprüfen"
+    },
+    "3": {
+        "Temperatur": 92,
+        "Füllstand": 0,
+        "Pumpe gestartet": false,
+        "Maßnahme für die gemessene Temperatur": "Ursache für Timeout überprüfen"
+    },
+    "4": {
+        "Temperatur": 95,
+        "Füllstand": 0,
+        "Pumpe gestartet": false,
+        "Maßnahme für die gemessene Temperatur": "Ursache für Timeout überprüfen"
+    }
+}
